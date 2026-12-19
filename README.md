@@ -3,7 +3,7 @@
 A public, searchable reference for the history of Cabot, Arkansas — built from the
 city's public records and local news indexes.
 
-**Site:** https://hirammcknoxt.github.io/cabot-history/ (GitHub Pages, served from
+**Site:** https://thestoicopposition.github.io/cabot-history/ (GitHub Pages, served from
 the `main` branch root of this repository)
 
 ## What's here
